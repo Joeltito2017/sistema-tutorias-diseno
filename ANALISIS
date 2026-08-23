@@ -1,0 +1,51 @@
+# Análisis del Dominio
+
+## Sistema de Gestión de Tutorías
+
+### Clases Principales
+
+### Estudiante
+Responsabilidad:
+Solicitar tutorías con docentes.
+
+Información:
+- Código
+- Nombre
+- Correo
+
+### Docente
+Responsabilidad:
+Administrar horarios disponibles para tutorías.
+
+Información:
+- Código
+- Nombre
+- Correo
+- Especialidad
+
+### HorarioDisponible
+Responsabilidad:
+Mantener la disponibilidad de horarios.
+
+Información:
+- Fecha
+- Hora inicio
+- Hora fin
+
+### Reserva
+Responsabilidad:
+Registrar una tutoría entre estudiante y docente.
+
+Información:
+- Número reserva
+- Estado
+- Fecha
+
+### ServicioReservas
+Responsabilidad:
+Validar reglas de negocio y gestionar reservas.
+
+Reglas:
+- Un horario solo puede reservarse una vez.
+- Una reserva puede cancelarse.
+- Una reserva puede reprogramarse.
